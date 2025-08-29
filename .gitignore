@@ -133,3 +133,4 @@ dist
 .hintrc
 .vscode
 package-lock.json
+.deployment
